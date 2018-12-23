@@ -1,5 +1,2 @@
-Ссылка на ER-диаграмму в виде файла xml:
-https://github.com/pavels3579/paul/blob/master/ER.xml
-
 Ссылка на ER-диаграмму в виде файла картинки:
-https://yadi.sk/i/OG6qqGffGyZZpw
+https://yadi.sk/i/NnMv_Q_1feBeSg
